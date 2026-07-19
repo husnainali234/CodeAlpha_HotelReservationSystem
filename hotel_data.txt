@@ -1,0 +1,13 @@
+NEXT,1
+ROOM,101,false
+ROOM,102,false
+ROOM,103,false
+ROOM,104,false
+ROOM,105,false
+ROOM,201,false
+ROOM,202,false
+ROOM,203,false
+ROOM,204,false
+ROOM,301,false
+ROOM,302,false
+ROOM,303,false
